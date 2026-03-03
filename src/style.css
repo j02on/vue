@@ -2,6 +2,49 @@
   font-family: 'Pretendard';
   src: url('/PretendardVariable.ttf');
 }
+
+:root {
+  /* Blue */
+  --blue-50: #f1f6ff;
+  --blue-100: #a7c6ff;
+  --blue-200: #74a7ff;
+  --blue-300: #3a87fd;
+  --blue-400: #0061fd;
+  --blue-500: #005bec;
+  --blue-600: #0056d6;
+  --blue-700: #0042a9;
+  --blue-800: #012f7b;
+  --blue-900: #011d57;
+
+  /* Gray */
+  --gray-0: #fefffe;
+  --gray-50: #f8f8f8;
+  --gray-100: #eeeded;
+  --gray-200: #c2c2c2;
+  --gray-300: #adadad;
+  --gray-400: #999999;
+  --gray-500: #858585;
+  --gray-600: #707070;
+  --gray-700: #5c5c5c;
+  --gray-800: #474747;
+  --gray-900: #282828;
+  --gray-1000: #000000;
+
+  /* Red */
+  --red-50: #fff2f2;
+  --red-100: #ffd2d2;
+  --red-200: #ffb5b5;
+  --red-300: #ff4848;
+  --red-400: #ff1a1a;
+
+  /* Yellow */
+  --yellow-100: #ffbb00;
+  --yellow-200: #fbe300;
+
+  /* Brown */
+  --brown-100: #3b1e1e;
+}
+
 * {
   margin: 0;
   padding: 0;
